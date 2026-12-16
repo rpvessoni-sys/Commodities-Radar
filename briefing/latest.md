@@ -1,4 +1,4 @@
-# Briefing consolidado — 2026-12-15
+# Briefing consolidado — 2026-12-16
 
 _Base 100% publica (CBOT/BCB/CEPEA/NAG/USDA/COT/clima) + notas manuais do consultor._
 
@@ -15,23 +15,9 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 
 # DADOS PUBLICOS (ultimos 14 dias)
 
-## abiove
-
-- 2026-12-01 | farelo_brasil | estoque_final: 1015.5196837897658 mil_t (ABIOVE projecoes_mensais | farelo | mes 12/2026)
-- 2026-12-01 | farelo_brasil | estoque_inicial: 1101.4257219409003 mil_t (ABIOVE projecoes_mensais | farelo | mes 12/2026)
-- 2026-12-01 | farelo_brasil | exportacao: 700.0 mil_t (ABIOVE projecoes_mensais | farelo | mes 12/2026)
-- 2026-12-01 | farelo_brasil | producao: 1659.0394113036511 mil_t (ABIOVE projecoes_mensais | farelo | mes 12/2026)
-- 2026-12-01 | oleo_brasil | estoque_final: 291.87935176989765 mil_t (ABIOVE projecoes_mensais | oleo | mes 12/2026)
-- 2026-12-01 | oleo_brasil | estoque_inicial: 315.25442492998815 mil_t (ABIOVE projecoes_mensais | oleo | mes 12/2026)
-- 2026-12-01 | oleo_brasil | producao: 415.1871689782802 mil_t (ABIOVE projecoes_mensais | oleo | mes 12/2026)
-- 2026-12-01 | soja_brasil | esmagamento: 2203.5374323262477 mil_t (ABIOVE projecoes_mensais | soja | mes 12/2026)
-- 2026-12-01 | soja_brasil | estoque_final: 1889.9122826199473 mil_t (ABIOVE projecoes_mensais | soja | mes 12/2026)
-- 2026-12-01 | soja_brasil | estoque_inicial: 3658.9889445987023 mil_t (ABIOVE projecoes_mensais | soja | mes 12/2026)
-
----
-
 ## anec
 
+- 2026-12-16 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
 - 2026-12-15 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
 - 2026-12-14 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
 - 2026-12-13 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
@@ -46,14 +32,17 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-04 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
 - 2026-12-03 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
 - 2026-12-02 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
-- 2026-12-01 | anec | links_relatorios: 0.0 count (Nenhum link de relatorio encontrado na pagina /estatisticas/. Estrutura pode ter mudado.)
 
 ---
 
 ## bcb
 
+- 2026-12-15 | eur_brl_ptax | valor: 6.2208 BRL/EUR (sgs=21619)
+- 2026-12-15 | selic_diaria | valor: 0.050788 % a.a. (sgs=11)
+- 2026-12-15 | usd_brl_ptax | valor: 5.7868 BRL/USD (sgs=1)
 - 2026-12-14 | eur_brl_ptax | valor: 6.1961 BRL/EUR (sgs=21619)
 - 2026-12-14 | selic_diaria | valor: 0.050788 % a.a. (sgs=11)
+- 2026-12-14 | usd_brl_ptax | valor: 5.7686 BRL/USD (sgs=1)
 - 2026-12-11 | eur_brl_ptax | valor: 6.1919 BRL/EUR (sgs=21619)
 - 2026-12-11 | selic_diaria | valor: 0.050788 % a.a. (sgs=11)
 - 2026-12-11 | usd_brl_ptax | valor: 5.7407 BRL/USD (sgs=1)
@@ -78,9 +67,6 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-02 | eur_brl_ptax | valor: 6.0698 BRL/EUR (sgs=21619)
 - 2026-12-02 | selic_diaria | valor: 0.050788 % a.a. (sgs=11)
 - 2026-12-02 | usd_brl_ptax | valor: 5.5912 BRL/USD (sgs=1)
-- 2026-12-01 | eur_brl_ptax | valor: 6.0553 BRL/EUR (sgs=21619)
-- 2026-12-01 | selic_diaria | valor: 0.050788 % a.a. (sgs=11)
-- 2026-12-01 | usd_brl_ptax | valor: 5.5686 BRL/USD (sgs=1)
 
 ---
 
@@ -110,71 +96,52 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-08 | soja_cbot | producer_short: 561830.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
 - 2026-12-08 | soja_cbot | swap_long: 132443.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
 - 2026-12-08 | soja_cbot | swap_short: 43807.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | farelo_cbot | managed_money_long: 166578.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | farelo_cbot | managed_money_net: 149044.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE — long - short)
-- 2026-12-01 | farelo_cbot | managed_money_short: 17534.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | farelo_cbot | open_interest: 578873.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | farelo_cbot | producer_long: 75811.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | farelo_cbot | producer_short: 366235.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | farelo_cbot | swap_long: 118426.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | farelo_cbot | swap_short: 17685.0 contratos (SOYBEAN MEAL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | oleo_cbot | managed_money_long: 83111.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | oleo_cbot | managed_money_net: -1329.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE — long - short)
-- 2026-12-01 | oleo_cbot | managed_money_short: 84440.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | oleo_cbot | open_interest: 587284.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | oleo_cbot | producer_long: 175493.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | oleo_cbot | producer_short: 284341.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | oleo_cbot | swap_long: 97454.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | oleo_cbot | swap_short: 5556.0 contratos (SOYBEAN OIL - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | soja_cbot | managed_money_long: 177551.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | soja_cbot | managed_money_net: 146347.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE — long - short)
-- 2026-12-01 | soja_cbot | managed_money_short: 31204.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | soja_cbot | open_interest: 1005401.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | soja_cbot | producer_long: 332203.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | soja_cbot | producer_short: 565779.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | soja_cbot | swap_long: 127894.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
-- 2026-12-01 | soja_cbot | swap_short: 43499.0 contratos (SOYBEANS - CHICAGO BOARD OF TRADE)
 
 ---
 
 ## cme_cbot
 
+- 2026-12-16 | heating_oil_cbot | abertura: 3.1415998935699463 USD/galão (ticker=HO=F)
+- 2026-12-16 | heating_oil_cbot | fechamento: 3.132200002670288 USD/galão (ticker=HO=F)
+- 2026-12-16 | heating_oil_cbot | maxima: 3.1480000019073486 USD/galão (ticker=HO=F)
+- 2026-12-16 | heating_oil_cbot | minima: 3.1280999183654785 USD/galão (ticker=HO=F)
+- 2026-12-16 | heating_oil_cbot | volume: 261.0 contratos (ticker=HO=F)
 - 2026-12-15 | farelo_cbot | abertura: 343.0 USD/short_ton (ticker=ZMF27.CBT)
-- 2026-12-15 | farelo_cbot | fechamento: 339.1000061035156 USD/short_ton (ticker=ZMF27.CBT)
-- 2026-12-15 | farelo_cbot | fechamento_F27: 339.1000061035156 USD/short_ton (ticker=ZMF27.CBT venc=jan/27)
-- 2026-12-15 | farelo_cbot | fechamento_H27: 338.6000061035156 USD/short_ton (ticker=ZMH27.CBT venc=mar/27)
-- 2026-12-15 | farelo_cbot | fechamento_K27: 339.8999938964844 USD/short_ton (ticker=ZMK27.CBT venc=mai/27)
-- 2026-12-15 | farelo_cbot | fechamento_N27: 342.79998779296875 USD/short_ton (ticker=ZMN27.CBT venc=jul/27)
-- 2026-12-15 | farelo_cbot | fechamento_Q27: 340.79998779296875 USD/short_ton (ticker=ZMQ27.CBT venc=ago/27)
+- 2026-12-15 | farelo_cbot | fechamento: 342.20001220703125 USD/short_ton (ticker=ZMF27.CBT)
+- 2026-12-15 | farelo_cbot | fechamento_F27: 342.20001220703125 USD/short_ton (ticker=ZMF27.CBT venc=jan/27)
+- 2026-12-15 | farelo_cbot | fechamento_H27: 341.79998779296875 USD/short_ton (ticker=ZMH27.CBT venc=mar/27)
+- 2026-12-15 | farelo_cbot | fechamento_K27: 342.79998779296875 USD/short_ton (ticker=ZMK27.CBT venc=mai/27)
+- 2026-12-15 | farelo_cbot | fechamento_N27: 345.8999938964844 USD/short_ton (ticker=ZMN27.CBT venc=jul/27)
+- 2026-12-15 | farelo_cbot | fechamento_Q27: 343.29998779296875 USD/short_ton (ticker=ZMQ27.CBT venc=ago/27)
 - 2026-12-15 | farelo_cbot | maxima: 343.3999938964844 USD/short_ton (ticker=ZMF27.CBT)
-- 2026-12-15 | farelo_cbot | minima: 338.29998779296875 USD/short_ton (ticker=ZMF27.CBT)
-- 2026-12-15 | farelo_cbot | volume: 26556.0 contratos (ticker=ZMF27.CBT)
-- 2026-12-15 | heating_oil_cbot | abertura: 3.1552999019622803 USD/galão (ticker=HO=F)
-- 2026-12-15 | heating_oil_cbot | fechamento: 3.1201000213623047 USD/galão (ticker=HO=F)
-- 2026-12-15 | heating_oil_cbot | maxima: 3.1728999614715576 USD/galão (ticker=HO=F)
-- 2026-12-15 | heating_oil_cbot | minima: 3.112299919128418 USD/galão (ticker=HO=F)
-- 2026-12-15 | heating_oil_cbot | volume: 15185.0 contratos (ticker=HO=F)
+- 2026-12-15 | farelo_cbot | minima: 338.0 USD/short_ton (ticker=ZMF27.CBT)
+- 2026-12-15 | farelo_cbot | volume: 60985.0 contratos (ticker=ZMF27.CBT)
+- 2026-12-15 | heating_oil_cbot | abertura: 3.1415998935699463 USD/galão (ticker=HO=F)
+- 2026-12-15 | heating_oil_cbot | fechamento: 3.1322999000549316 USD/galão (ticker=HO=F)
+- 2026-12-15 | heating_oil_cbot | maxima: 3.1480000019073486 USD/galão (ticker=HO=F)
+- 2026-12-15 | heating_oil_cbot | minima: 3.1280999183654785 USD/galão (ticker=HO=F)
+- 2026-12-15 | heating_oil_cbot | volume: 261.0 contratos (ticker=HO=F)
 - 2026-12-15 | oleo_cbot | abertura: 55.66999816894531 USD_cts/lb (ticker=ZLF27.CBT)
-- 2026-12-15 | oleo_cbot | fechamento: 54.310001373291016 USD_cts/lb (ticker=ZLF27.CBT)
-- 2026-12-15 | oleo_cbot | fechamento_F27: 54.310001373291016 USD_cts/lb (ticker=ZLF27.CBT venc=jan/27)
-- 2026-12-15 | oleo_cbot | fechamento_H27: 54.900001525878906 USD_cts/lb (ticker=ZLH27.CBT venc=mar/27)
-- 2026-12-15 | oleo_cbot | fechamento_K27: 55.45000076293945 USD_cts/lb (ticker=ZLK27.CBT venc=mai/27)
-- 2026-12-15 | oleo_cbot | fechamento_N27: 55.810001373291016 USD_cts/lb (ticker=ZLN27.CBT venc=jul/27)
-- 2026-12-15 | oleo_cbot | fechamento_Q27: 55.650001525878906 USD_cts/lb (ticker=ZLQ27.CBT venc=ago/27)
+- 2026-12-15 | oleo_cbot | fechamento: 54.470001220703125 USD_cts/lb (ticker=ZLF27.CBT)
+- 2026-12-15 | oleo_cbot | fechamento_F27: 54.470001220703125 USD_cts/lb (ticker=ZLF27.CBT venc=jan/27)
+- 2026-12-15 | oleo_cbot | fechamento_H27: 55.060001373291016 USD_cts/lb (ticker=ZLH27.CBT venc=mar/27)
+- 2026-12-15 | oleo_cbot | fechamento_K27: 55.61000061035156 USD_cts/lb (ticker=ZLK27.CBT venc=mai/27)
+- 2026-12-15 | oleo_cbot | fechamento_N27: 55.95000076293945 USD_cts/lb (ticker=ZLN27.CBT venc=jul/27)
+- 2026-12-15 | oleo_cbot | fechamento_Q27: 55.86000061035156 USD_cts/lb (ticker=ZLQ27.CBT venc=ago/27)
 - 2026-12-15 | oleo_cbot | maxima: 55.849998474121094 USD_cts/lb (ticker=ZLF27.CBT)
-- 2026-12-15 | oleo_cbot | minima: 54.2400016784668 USD_cts/lb (ticker=ZLF27.CBT)
-- 2026-12-15 | oleo_cbot | volume: 42145.0 contratos (ticker=ZLF27.CBT)
+- 2026-12-15 | oleo_cbot | minima: 53.779998779296875 USD_cts/lb (ticker=ZLF27.CBT)
+- 2026-12-15 | oleo_cbot | volume: 96010.0 contratos (ticker=ZLF27.CBT)
 - 2026-12-15 | soja_cbot | abertura: 1254.5 USD/bushel (ticker=ZSF27.CBT)
-- 2026-12-15 | soja_cbot | fechamento: 1236.0 USD/bushel (ticker=ZSF27.CBT)
-- 2026-12-15 | soja_cbot | fechamento_F27: 1236.0 USD/bushel (ticker=ZSF27.CBT venc=jan/27)
-- 2026-12-15 | soja_cbot | fechamento_H27: 1234.5 USD/bushel (ticker=ZSH27.CBT venc=mar/27)
-- 2026-12-15 | soja_cbot | fechamento_K27: 1239.25 USD/bushel (ticker=ZSK27.CBT venc=mai/27)
-- 2026-12-15 | soja_cbot | fechamento_N27: 1244.0 USD/bushel (ticker=ZSN27.CBT venc=jul/27)
-- 2026-12-15 | soja_cbot | fechamento_Q27: 1224.5 USD/bushel (ticker=ZSQ27.CBT venc=ago/27)
-- 2026-12-15 | soja_cbot | fechamento_U27: 1191.25 USD/bushel (ticker=ZSU27.CBT venc=set/27)
+- 2026-12-15 | soja_cbot | fechamento: 1242.5 USD/bushel (ticker=ZSF27.CBT)
+- 2026-12-15 | soja_cbot | fechamento_F27: 1242.5 USD/bushel (ticker=ZSF27.CBT venc=jan/27)
+- 2026-12-15 | soja_cbot | fechamento_H27: 1237.5 USD/bushel (ticker=ZSH27.CBT venc=mar/27)
+- 2026-12-15 | soja_cbot | fechamento_K27: 1239.75 USD/bushel (ticker=ZSK27.CBT venc=mai/27)
+- 2026-12-15 | soja_cbot | fechamento_N27: 1242.75 USD/bushel (ticker=ZSN27.CBT venc=jul/27)
+- 2026-12-15 | soja_cbot | fechamento_Q27: 1223.0 USD/bushel (ticker=ZSQ27.CBT venc=ago/27)
+- 2026-12-15 | soja_cbot | fechamento_U27: 1188.5 USD/bushel (ticker=ZSU27.CBT venc=set/27)
 - 2026-12-15 | soja_cbot | maxima: 1255.5 USD/bushel (ticker=ZSF27.CBT)
 - 2026-12-15 | soja_cbot | minima: 1234.25 USD/bushel (ticker=ZSF27.CBT)
-- 2026-12-15 | soja_cbot | volume: 73148.0 contratos (ticker=ZSF27.CBT)
+- 2026-12-15 | soja_cbot | volume: 137880.0 contratos (ticker=ZSF27.CBT)
 - 2026-12-14 | farelo_cbot | abertura: 343.20001220703125 USD/short_ton (ticker=ZMF27.CBT)
 - 2026-12-14 | farelo_cbot | fechamento: 342.79998779296875 USD/short_ton (ticker=ZMF27.CBT)
 - 2026-12-14 | farelo_cbot | fechamento_F27: 342.79998779296875 USD/short_ton (ticker=ZMF27.CBT venc=jan/27)
@@ -184,26 +151,23 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-14 | farelo_cbot | fechamento_Q27: 341.6000061035156 USD/short_ton (ticker=ZMQ27.CBT venc=ago/27)
 - 2026-12-14 | farelo_cbot | fechamento_Z26: 343.0 USD/short_ton (ticker=ZMZ26.CBT venc=dez/26)
 - 2026-12-14 | farelo_cbot | maxima: 343.5 USD/short_ton (ticker=ZMF27.CBT)
-- 2026-12-14 | farelo_cbot | minima: 338.3999938964844 USD/short_ton (ticker=ZMF27.CBT)
-- 2026-12-14 | farelo_cbot | volume: 88603.0 contratos (ticker=ZMF27.CBT)
-- 2026-12-14 | heating_oil_cbot | abertura: 3.2102999687194824 USD/galão (ticker=HO=F)
-- 2026-12-14 | heating_oil_cbot | fechamento: 3.158099889755249 USD/galão (ticker=HO=F)
-- 2026-12-14 | heating_oil_cbot | maxima: 3.258699893951416 USD/galão (ticker=HO=F)
 
 ---
 
 ## indicators
 
-- 2026-12-15 | biodiesel_us | custo_oleo_usd_galao: 4.0733 USD/galão (7.5 lb × óleo 54.31 cts/lb)
-- 2026-12-15 | biodiesel_us | margem_usd_galao: 1.4118 USD/galão (receita 6.29 (HO 3.12 + 1.5×RIN 2.11) − custo 4.87 (óleo 4.07 + ind 0.80))
-- 2026-12-15 | biodiesel_us | receita_usd_galao: 6.2851 USD/galão (HO 3.12 + 1.5×RIN 2.11)
-- 2026-12-15 | complexo_soja | crush_margin_usd_bu: 1.0743 USD/bushel (Board Crush: farelo 339.10 + oleo 54.31 − soja 1236.00)
-- 2026-12-15 | complexo_soja | far_soj_ratio_pct: 82.31 % (farelo 339.10/sht ÷ (soja 1236.00cts × 33.33) — <80 abundante, >=87 apertado)
+- 2026-12-16 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
+- 2026-12-16 | complexo_soja | indice_suporte_oleo: 80.0 0-100 (óleo domina o crush (4/5 condições))
+- 2026-12-15 | biodiesel_us | custo_oleo_usd_galao: 4.0853 USD/galão (7.5 lb × óleo 54.47 cts/lb)
+- 2026-12-15 | biodiesel_us | margem_usd_galao: 1.412 USD/galão (receita 6.30 (HO 3.13 + 1.5×RIN 2.11) − custo 4.89 (óleo 4.09 + ind 0.80))
+- 2026-12-15 | biodiesel_us | receita_usd_galao: 6.2973 USD/galão (HO 3.13 + 1.5×RIN 2.11)
+- 2026-12-15 | complexo_soja | crush_margin_usd_bu: 1.0951 USD/bushel (Board Crush: farelo 342.20 + oleo 54.47 − soja 1242.50)
+- 2026-12-15 | complexo_soja | far_soj_ratio_pct: 82.62 % (farelo 342.20/sht ÷ (soja 1242.50cts × 33.33) — <80 abundante, >=87 apertado)
 - 2026-12-15 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
 - 2026-12-15 | complexo_soja | indice_suporte_oleo: 80.0 0-100 (óleo domina o crush (4/5 condições))
-- 2026-12-15 | complexo_soja | oil_meal_spread_usd_bu: -1.4861 USD/bushel (Oleo - Farelo (positivo = oleo manda))
-- 2026-12-15 | complexo_soja | oil_share_pct: 44.47 % (valor oleo 5.97 / total 13.43)
-- 2026-12-15 | soja_paridade_br | brl_saca_paridade: 156.43 BRL/saca60kg (CBOT 1236.00 cts × USD/BRL 5.7407 (sem basis))
+- 2026-12-15 | complexo_soja | oil_meal_spread_usd_bu: -1.5367 USD/bushel (Oleo - Farelo (positivo = oleo manda))
+- 2026-12-15 | complexo_soja | oil_share_pct: 44.32 % (valor oleo 5.99 / total 13.52)
+- 2026-12-15 | soja_paridade_br | brl_saca_paridade: 158.51 BRL/saca60kg (CBOT 1242.50 cts × USD/BRL 5.7868 (sem basis))
 - 2026-12-14 | biodiesel_us | custo_oleo_usd_galao: 4.1752 USD/galão (7.5 lb × óleo 55.67 cts/lb)
 - 2026-12-14 | biodiesel_us | margem_usd_galao: 1.3479 USD/galão (receita 6.32 (HO 3.16 + 1.5×RIN 2.11) − custo 4.98 (óleo 4.18 + ind 0.80))
 - 2026-12-14 | biodiesel_us | receita_usd_galao: 6.3231 USD/galão (HO 3.16 + 1.5×RIN 2.11)
@@ -213,7 +177,7 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-14 | complexo_soja | indice_suporte_oleo: 80.0 0-100 (óleo domina o crush (4/5 condições))
 - 2026-12-14 | complexo_soja | oil_meal_spread_usd_bu: -1.4179 USD/bushel (Oleo - Farelo (positivo = oleo manda))
 - 2026-12-14 | complexo_soja | oil_share_pct: 44.81 % (valor oleo 6.12 / total 13.67)
-- 2026-12-14 | soja_paridade_br | brl_saca_paridade: 158.71 BRL/saca60kg (CBOT 1254.00 cts × USD/BRL 5.7407 (sem basis))
+- 2026-12-14 | soja_paridade_br | brl_saca_paridade: 159.48 BRL/saca60kg (CBOT 1254.00 cts × USD/BRL 5.7686 (sem basis))
 - 2026-12-13 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
 - 2026-12-13 | complexo_soja | indice_suporte_oleo: 80.0 0-100 (óleo domina o crush (4/5 condições))
 - 2026-12-12 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
@@ -242,8 +206,6 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-09 | biodiesel_us | margem_usd_galao: 1.4002 USD/galão (receita 6.53 (HO 3.37 + 1.5×RIN 2.11) − custo 5.13 (óleo 4.33 + ind 0.80))
 - 2026-12-09 | biodiesel_us | receita_usd_galao: 6.5337 USD/galão (HO 3.37 + 1.5×RIN 2.11)
 - 2026-12-09 | complexo_soja | crush_margin_usd_bu: 1.3124 USD/bushel (Board Crush: farelo 347.80 + oleo 57.78 − soja 1269.50)
-- 2026-12-09 | complexo_soja | far_soj_ratio_pct: 82.19 % (farelo 347.80/sht ÷ (soja 1269.50cts × 33.33) — <80 abundante, >=87 apertado)
-- 2026-12-09 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
 
 ---
 
@@ -252,49 +214,49 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-16 | cascavel_pr | temp_max_manha: 28.0 C (Cascavel/PR — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
 - 2026-12-16 | cascavel_pr | temp_max_noite: 28.0 C (Cascavel/PR — Muitas nuvens)
 - 2026-12-16 | cascavel_pr | temp_max_tarde: 28.0 C (Cascavel/PR — Muitas nuvens)
-- 2026-12-16 | cascavel_pr | temp_min_manha: 19.0 C (Cascavel/PR — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | cascavel_pr | temp_min_noite: 19.0 C (Cascavel/PR — Muitas nuvens)
-- 2026-12-16 | cascavel_pr | temp_min_tarde: 19.0 C (Cascavel/PR — Muitas nuvens)
-- 2026-12-16 | cuiaba_mt | temp_max_manha: 32.0 C (Cuiaba/MT — Muitas nuvens)
+- 2026-12-16 | cascavel_pr | temp_min_manha: 20.0 C (Cascavel/PR — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
+- 2026-12-16 | cascavel_pr | temp_min_noite: 20.0 C (Cascavel/PR — Muitas nuvens)
+- 2026-12-16 | cascavel_pr | temp_min_tarde: 20.0 C (Cascavel/PR — Muitas nuvens)
+- 2026-12-16 | cuiaba_mt | temp_max_manha: 32.0 C (Cuiaba/MT — Muitas nuvens com chuva isolada)
 - 2026-12-16 | cuiaba_mt | temp_max_noite: 32.0 C (Cuiaba/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
 - 2026-12-16 | cuiaba_mt | temp_max_tarde: 32.0 C (Cuiaba/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | cuiaba_mt | temp_min_manha: 25.0 C (Cuiaba/MT — Muitas nuvens)
+- 2026-12-16 | cuiaba_mt | temp_min_manha: 25.0 C (Cuiaba/MT — Muitas nuvens com chuva isolada)
 - 2026-12-16 | cuiaba_mt | temp_min_noite: 25.0 C (Cuiaba/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
 - 2026-12-16 | cuiaba_mt | temp_min_tarde: 25.0 C (Cuiaba/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | lucas_rio_verde_mt | temp_max_manha: 33.0 C (Lucas do Rio Verde/MT — Muitas nuvens)
+- 2026-12-16 | lucas_rio_verde_mt | temp_max_manha: 33.0 C (Lucas do Rio Verde/MT — Muitas nuvens com chuva isolada)
 - 2026-12-16 | lucas_rio_verde_mt | temp_max_noite: 33.0 C (Lucas do Rio Verde/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
 - 2026-12-16 | lucas_rio_verde_mt | temp_max_tarde: 33.0 C (Lucas do Rio Verde/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | lucas_rio_verde_mt | temp_min_manha: 24.0 C (Lucas do Rio Verde/MT — Muitas nuvens)
-- 2026-12-16 | lucas_rio_verde_mt | temp_min_noite: 24.0 C (Lucas do Rio Verde/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | lucas_rio_verde_mt | temp_min_tarde: 24.0 C (Lucas do Rio Verde/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | maringa_pr | temp_max_manha: 29.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | maringa_pr | temp_max_noite: 29.0 C (Maringa/PR — Muitas nuvens com chuva isolada)
-- 2026-12-16 | maringa_pr | temp_max_tarde: 29.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva isoladas)
-- 2026-12-16 | maringa_pr | temp_min_manha: 21.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | maringa_pr | temp_min_noite: 21.0 C (Maringa/PR — Muitas nuvens com chuva isolada)
-- 2026-12-16 | maringa_pr | temp_min_tarde: 21.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva isoladas)
+- 2026-12-16 | lucas_rio_verde_mt | temp_min_manha: 25.0 C (Lucas do Rio Verde/MT — Muitas nuvens com chuva isolada)
+- 2026-12-16 | lucas_rio_verde_mt | temp_min_noite: 25.0 C (Lucas do Rio Verde/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
+- 2026-12-16 | lucas_rio_verde_mt | temp_min_tarde: 25.0 C (Lucas do Rio Verde/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
+- 2026-12-16 | maringa_pr | temp_max_manha: 27.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
+- 2026-12-16 | maringa_pr | temp_max_noite: 27.0 C (Maringa/PR — Muitas nuvens com chuva isolada)
+- 2026-12-16 | maringa_pr | temp_max_tarde: 27.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva isoladas)
+- 2026-12-16 | maringa_pr | temp_min_manha: 22.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
+- 2026-12-16 | maringa_pr | temp_min_noite: 22.0 C (Maringa/PR — Muitas nuvens com chuva isolada)
+- 2026-12-16 | maringa_pr | temp_min_tarde: 22.0 C (Maringa/PR — Muitas nuvens com pancadas de chuva isoladas)
 - 2026-12-16 | passo_fundo_rs | temp_max_manha: 27.0 C (Passo Fundo/RS — Muitas nuvens)
 - 2026-12-16 | passo_fundo_rs | temp_max_noite: 27.0 C (Passo Fundo/RS — Poucas nuvens)
 - 2026-12-16 | passo_fundo_rs | temp_max_tarde: 27.0 C (Passo Fundo/RS — Poucas nuvens)
-- 2026-12-16 | passo_fundo_rs | temp_min_manha: 18.0 C (Passo Fundo/RS — Muitas nuvens)
-- 2026-12-16 | passo_fundo_rs | temp_min_noite: 18.0 C (Passo Fundo/RS — Poucas nuvens)
-- 2026-12-16 | passo_fundo_rs | temp_min_tarde: 18.0 C (Passo Fundo/RS — Poucas nuvens)
-- 2026-12-16 | rio_verde_go | temp_max_manha: 30.0 C (Rio Verde/GO — Muitas nuvens)
+- 2026-12-16 | passo_fundo_rs | temp_min_manha: 16.0 C (Passo Fundo/RS — Muitas nuvens)
+- 2026-12-16 | passo_fundo_rs | temp_min_noite: 16.0 C (Passo Fundo/RS — Poucas nuvens)
+- 2026-12-16 | passo_fundo_rs | temp_min_tarde: 16.0 C (Passo Fundo/RS — Poucas nuvens)
+- 2026-12-16 | rio_verde_go | temp_max_manha: 30.0 C (Rio Verde/GO — Muitas nuvens com chuva isolada)
 - 2026-12-16 | rio_verde_go | temp_max_noite: 30.0 C (Rio Verde/GO — Muitas nuvens com chuva isolada)
 - 2026-12-16 | rio_verde_go | temp_max_tarde: 30.0 C (Rio Verde/GO — Muitas nuvens com pancadas de chuva isoladas)
-- 2026-12-16 | rio_verde_go | temp_min_manha: 23.0 C (Rio Verde/GO — Muitas nuvens)
+- 2026-12-16 | rio_verde_go | temp_min_manha: 23.0 C (Rio Verde/GO — Muitas nuvens com chuva isolada)
 - 2026-12-16 | rio_verde_go | temp_min_noite: 23.0 C (Rio Verde/GO — Muitas nuvens com chuva isolada)
 - 2026-12-16 | rio_verde_go | temp_min_tarde: 23.0 C (Rio Verde/GO — Muitas nuvens com pancadas de chuva isoladas)
-- 2026-12-16 | sinop_mt | temp_max_manha: 33.0 C (Sinop/MT — Muitas nuvens)
-- 2026-12-16 | sinop_mt | temp_max_noite: 33.0 C (Sinop/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | sinop_mt | temp_max_tarde: 33.0 C (Sinop/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | sinop_mt | temp_min_manha: 25.0 C (Sinop/MT — Muitas nuvens)
+- 2026-12-16 | sinop_mt | temp_max_manha: 34.0 C (Sinop/MT — Muitas nuvens com chuva isolada)
+- 2026-12-16 | sinop_mt | temp_max_noite: 34.0 C (Sinop/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
+- 2026-12-16 | sinop_mt | temp_max_tarde: 34.0 C (Sinop/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
+- 2026-12-16 | sinop_mt | temp_min_manha: 25.0 C (Sinop/MT — Muitas nuvens com chuva isolada)
 - 2026-12-16 | sinop_mt | temp_min_noite: 25.0 C (Sinop/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
 - 2026-12-16 | sinop_mt | temp_min_tarde: 25.0 C (Sinop/MT — Muitas nuvens com pancadas de chuva e trovoadas isoladas)
-- 2026-12-16 | sorriso_mt | temp_max_manha: 33.0 C (Sorriso/MT — Muitas nuvens)
-- 2026-12-16 | sorriso_mt | temp_max_noite: 33.0 C (Sorriso/MT — Muitas nuvens com chuva isolada)
-- 2026-12-16 | sorriso_mt | temp_max_tarde: 33.0 C (Sorriso/MT — Muitas nuvens com pancadas de chuva isoladas)
-- 2026-12-16 | sorriso_mt | temp_min_manha: 24.0 C (Sorriso/MT — Muitas nuvens)
+- 2026-12-16 | sorriso_mt | temp_max_manha: 32.0 C (Sorriso/MT — Muitas nuvens com chuva isolada)
+- 2026-12-16 | sorriso_mt | temp_max_noite: 32.0 C (Sorriso/MT — Muitas nuvens com chuva isolada)
+- 2026-12-16 | sorriso_mt | temp_max_tarde: 32.0 C (Sorriso/MT — Muitas nuvens com pancadas de chuva isoladas)
+- 2026-12-16 | sorriso_mt | temp_min_manha: 24.0 C (Sorriso/MT — Muitas nuvens com chuva isolada)
 - 2026-12-16 | sorriso_mt | temp_min_noite: 24.0 C (Sorriso/MT — Muitas nuvens com chuva isolada)
 - 2026-12-16 | sorriso_mt | temp_min_tarde: 24.0 C (Sorriso/MT — Muitas nuvens com pancadas de chuva isoladas)
 - 2026-12-15 | cascavel_pr | temp_max_manha: 24.0 C (Cascavel/PR — Muitas nuvens com pancadas de chuva e trovoadas)
@@ -304,6 +266,7 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 
 ## mpob
 
+- 2026-12-16 | palma_malasia | page_fetched: 3206.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
 - 2026-12-15 | palma_malasia | page_fetched: 3206.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
 - 2026-12-14 | palma_malasia | page_fetched: 3208.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
 - 2026-12-13 | palma_malasia | page_fetched: 3208.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
@@ -318,12 +281,12 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-04 | palma_malasia | page_fetched: 3209.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
 - 2026-12-03 | palma_malasia | page_fetched: 3209.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
 - 2026-12-02 | palma_malasia | page_fetched: 3209.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
-- 2026-12-01 | palma_malasia | page_fetched: 3209.0 chars (MPOB acessivel mas parser nao extraiu numeros — verificar estrutura.)
 
 ---
 
 ## noaa_cpc
 
+- 2026-12-16 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
 - 2026-12-15 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
 - 2026-12-14 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
 - 2026-12-13 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
@@ -338,12 +301,12 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-04 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
 - 2026-12-03 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
 - 2026-12-02 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
-- 2026-12-01 | enso | status: 0.0 categorico (ENSO Alert: El Niño Advisory)
 
 ---
 
 ## noticias_rss
 
+- 2026-12-16 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
 - 2026-12-15 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
 - 2026-12-14 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
 - 2026-12-13 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
@@ -358,7 +321,6 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-04 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
 - 2026-12-03 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
 - 2026-12-02 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
-- 2026-12-01 | noticias | items_fetched: 0.0 items (0 items lidos, 0 mantidos (soja/farelo/oleo))
 
 ---
 
@@ -423,12 +385,18 @@ Bandas calculadas via MA20+volatilidade+slope curto. Claude Code DEVE refinar co
 
 | Geracao | Horizonte | Alvo | Commodity | Spot ref | Baixo | Central | Alto | Vies |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | 7d | 2026-12-22 | farelo_cbot | 339.10 | 326.78 | 342.84 | 358.91 | altista |
-| 2026-12-15 | 7d | 2026-12-22 | oleo_cbot | 54.31 | 50.33 | 53.35 | 56.37 | baixista |
-| 2026-12-15 | 7d | 2026-12-22 | soja_cbot | 1236.00 | 1209.89 | 1254.69 | 1299.49 | altista |
-| 2026-12-15 | 30d | 2027-01-14 | farelo_cbot | 339.10 | 319.62 | 352.88 | 386.14 | altista |
-| 2026-12-15 | 30d | 2027-01-14 | oleo_cbot | 54.31 | 42.83 | 49.08 | 55.33 | baixista |
-| 2026-12-15 | 30d | 2027-01-14 | soja_cbot | 1236.00 | 1220.04 | 1312.79 | 1405.55 | altista |
+| 2026-12-16 | 7d | 2026-12-23 | farelo_cbot | 342.20 | 329.50 | 345.74 | 361.98 | altista |
+| 2026-12-16 | 7d | 2026-12-23 | oleo_cbot | 54.47 | 50.45 | 53.50 | 56.54 | baixista |
+| 2026-12-16 | 7d | 2026-12-23 | soja_cbot | 1242.50 | 1216.12 | 1260.76 | 1305.40 | altista |
+| 2026-12-16 | 30d | 2027-01-15 | farelo_cbot | 342.20 | 322.21 | 355.84 | 389.46 | altista |
+| 2026-12-16 | 30d | 2027-01-15 | oleo_cbot | 54.47 | 42.93 | 49.23 | 55.53 | baixista |
+| 2026-12-16 | 30d | 2027-01-15 | soja_cbot | 1242.50 | 1226.58 | 1318.99 | 1411.40 | altista |
+| 2026-12-15 | 7d | 2026-12-22 | farelo_cbot | 342.20 | 326.78 | 342.84 | 358.91 | altista |
+| 2026-12-15 | 7d | 2026-12-22 | oleo_cbot | 54.47 | 50.33 | 53.35 | 56.37 | baixista |
+| 2026-12-15 | 7d | 2026-12-22 | soja_cbot | 1242.50 | 1209.89 | 1254.69 | 1299.49 | altista |
+| 2026-12-15 | 30d | 2027-01-14 | farelo_cbot | 342.20 | 319.62 | 352.88 | 386.14 | altista |
+| 2026-12-15 | 30d | 2027-01-14 | oleo_cbot | 54.47 | 42.83 | 49.08 | 55.33 | baixista |
+| 2026-12-15 | 30d | 2027-01-14 | soja_cbot | 1242.50 | 1220.04 | 1312.79 | 1405.55 | altista |
 | 2026-12-14 | 7d | 2026-12-21 | farelo_cbot | 342.80 | 330.62 | 346.74 | 362.86 | altista |
 | 2026-12-14 | 7d | 2026-12-21 | oleo_cbot | 55.67 | 52.76 | 55.82 | 58.89 | baixista |
 | 2026-12-14 | 7d | 2026-12-21 | soja_cbot | 1254.00 | 1236.19 | 1280.19 | 1324.19 | altista |
@@ -441,49 +409,43 @@ Bandas calculadas via MA20+volatilidade+slope curto. Claude Code DEVE refinar co
 | 2026-12-13 | 30d | 2027-01-12 | farelo_cbot | 343.20 | 342.52 | 376.43 | 410.34 | altista |
 | 2026-12-13 | 30d | 2027-01-12 | oleo_cbot | 56.67 | 44.40 | 50.70 | 57.00 | baixista |
 | 2026-12-13 | 30d | 2027-01-12 | soja_cbot | 1264.25 | 1253.16 | 1346.07 | 1438.97 | altista |
-| 2026-12-12 | 7d | 2026-12-19 | farelo_cbot | 343.20 | 334.97 | 351.18 | 367.39 | altista |
-| 2026-12-12 | 7d | 2026-12-19 | oleo_cbot | 56.67 | 52.42 | 55.45 | 58.47 | baixista |
-| 2026-12-12 | 7d | 2026-12-19 | soja_cbot | 1264.25 | 1237.83 | 1282.38 | 1326.92 | altista |
-| 2026-12-12 | 30d | 2027-01-11 | farelo_cbot | 343.20 | 342.87 | 376.43 | 409.99 | altista |
-| 2026-12-12 | 30d | 2027-01-11 | oleo_cbot | 56.67 | 44.43 | 50.70 | 56.96 | baixista |
-| 2026-12-12 | 30d | 2027-01-11 | soja_cbot | 1264.25 | 1253.86 | 1346.07 | 1438.27 | altista |
 
 ---
 
 
 ---
 
-# Fila de julgamento — 2026-12-15
+# Fila de julgamento — 2026-12-16
 
 **9 item(ns).** Frase-gatilho: "lê a fila de julgamento e trata"
 
-## 🔴 [nivel_tese] soja_cbot fechou em 1236.00 — acima da resistencia 1180.00
+## 🔴 [nivel_tese] soja_cbot fechou em 1242.50 — acima da resistencia 1180.00
 - id: `alerta-quebra_resistencia-soja_cbot-2026-12-15`
-- fato: soja_cbot = 1236.00 vs nivel 1180.00 (2026-12-15)
+- fato: soja_cbot = 1242.50 vs nivel 1180.00 (2026-12-15)
 - refs: soja_cbot
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
-## 🔴 [nivel_tese] oleo_cbot fechou em 54.31 — abaixo do suporte 72.00
+## 🔴 [nivel_tese] oleo_cbot fechou em 54.47 — abaixo do suporte 72.00
 - id: `alerta-quebra_suporte-oleo_cbot-2026-12-15`
-- fato: oleo_cbot = 54.31 vs nivel 72.00 (2026-12-15)
+- fato: oleo_cbot = 54.47 vs nivel 72.00 (2026-12-15)
 - refs: oleo_cbot
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
-## 🔴 [nivel_tese] farelo_cbot fechou em 339.10 — acima da resistencia 325.00
+## 🔴 [nivel_tese] farelo_cbot fechou em 342.20 — acima da resistencia 325.00
 - id: `alerta-quebra_resistencia-farelo_cbot-2026-12-15`
-- fato: farelo_cbot = 339.10 vs nivel 325.00 (2026-12-15)
+- fato: farelo_cbot = 342.20 vs nivel 325.00 (2026-12-15)
 - refs: farelo_cbot
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
-## 🔴 [nivel_tese] usd_brl_ptax fechou em 5.74 — acima da resistencia 5.30
-- id: `alerta-quebra_resistencia-usd_brl_ptax-2026-12-11`
-- fato: usd_brl_ptax = 5.74 vs nivel 5.30 (2026-12-11)
+## 🔴 [nivel_tese] usd_brl_ptax fechou em 5.79 — acima da resistencia 5.30
+- id: `alerta-quebra_resistencia-usd_brl_ptax-2026-12-15`
+- fato: usd_brl_ptax = 5.79 vs nivel 5.30 (2026-12-15)
 - refs: usd_brl_ptax
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
-## 🔴 [nivel_tese] complexo_soja fechou em 1.07 — abaixo do suporte 2.50
+## 🔴 [nivel_tese] complexo_soja fechou em 1.10 — abaixo do suporte 2.50
 - id: `alerta-quebra_suporte-complexo_soja-2026-12-15`
-- fato: complexo_soja = 1.07 vs nivel 2.50 (2026-12-15)
+- fato: complexo_soja = 1.10 vs nivel 2.50 (2026-12-15)
 - refs: complexo_soja
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
@@ -505,9 +467,9 @@ Bandas calculadas via MA20+volatilidade+slope curto. Claude Code DEVE refinar co
 - refs: farelo,ratio-far-soj,spread
 - leitura: A tese se confirmou? Atualizar status/insight.
 
-## 🟡 [release] NOPA novo (2026-12-15)
-- id: `release-nopa-2026-12-15`
-- fato: fonte nopa com data 2026-12-15 — coletado, ainda nao interpretado
+## 🟡 [release] NOPA novo (2026-12-16)
+- id: `release-nopa-2026-12-16`
+- fato: fonte nopa com data 2026-12-16 — coletado, ainda nao interpretado
 - refs: complexo_soja
 - leitura: O numero muda o balanco/tese? Algo relevante pro farelo?
 
