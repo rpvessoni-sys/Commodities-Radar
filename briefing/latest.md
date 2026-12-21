@@ -128,10 +128,10 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 ## cme_cbot
 
 - 2026-12-21 | heating_oil_cbot | abertura: 3.3657000064849854 USD/galão (ticker=HO=F)
-- 2026-12-21 | heating_oil_cbot | fechamento: 3.3605000972747803 USD/galão (ticker=HO=F)
+- 2026-12-21 | heating_oil_cbot | fechamento: 3.3522000312805176 USD/galão (ticker=HO=F)
 - 2026-12-21 | heating_oil_cbot | maxima: 3.3726999759674072 USD/galão (ticker=HO=F)
-- 2026-12-21 | heating_oil_cbot | minima: 3.355600118637085 USD/galão (ticker=HO=F)
-- 2026-12-21 | heating_oil_cbot | volume: 246.0 contratos (ticker=HO=F)
+- 2026-12-21 | heating_oil_cbot | minima: 3.3501999378204346 USD/galão (ticker=HO=F)
+- 2026-12-21 | heating_oil_cbot | volume: 262.0 contratos (ticker=HO=F)
 - 2026-12-20 | heating_oil_cbot | abertura: 3.3657000064849854 USD/galão (ticker=HO=F)
 - 2026-12-20 | heating_oil_cbot | fechamento: 3.3592000007629395 USD/galão (ticker=HO=F)
 - 2026-12-20 | heating_oil_cbot | maxima: 3.3726999759674072 USD/galão (ticker=HO=F)
