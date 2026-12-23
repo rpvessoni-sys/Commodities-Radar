@@ -125,13 +125,44 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 
 ## cme_cbot
 
+- 2026-12-23 | farelo_cbot | abertura: 341.0 USD/short_ton (ticker=ZMH27.CBT)
+- 2026-12-23 | farelo_cbot | fechamento: 341.1000061035156 USD/short_ton (ticker=ZMH27.CBT)
+- 2026-12-23 | farelo_cbot | fechamento_F27: 338.3999938964844 USD/short_ton (ticker=ZMF27.CBT venc=jan/27)
+- 2026-12-23 | farelo_cbot | fechamento_H27: 341.1000061035156 USD/short_ton (ticker=ZMH27.CBT venc=mar/27)
+- 2026-12-23 | farelo_cbot | fechamento_K27: 345.20001220703125 USD/short_ton (ticker=ZMK27.CBT venc=mai/27)
+- 2026-12-23 | farelo_cbot | fechamento_N27: 349.5 USD/short_ton (ticker=ZMN27.CBT venc=jul/27)
+- 2026-12-23 | farelo_cbot | fechamento_Q27: 347.70001220703125 USD/short_ton (ticker=ZMQ27.CBT venc=ago/27)
+- 2026-12-23 | farelo_cbot | maxima: 341.6000061035156 USD/short_ton (ticker=ZMH27.CBT)
+- 2026-12-23 | farelo_cbot | minima: 340.3999938964844 USD/short_ton (ticker=ZMH27.CBT)
+- 2026-12-23 | farelo_cbot | volume: 1712.0 contratos (ticker=ZMH27.CBT)
 - 2026-12-23 | heating_oil_cbot | abertura: 3.4316000938415527 USD/galão (ticker=HO=F)
-- 2026-12-23 | heating_oil_cbot | fechamento: 3.4203999042510986 USD/galão (ticker=HO=F)
+- 2026-12-23 | heating_oil_cbot | fechamento: 3.4168999195098877 USD/galão (ticker=HO=F)
 - 2026-12-23 | heating_oil_cbot | maxima: 3.4316000938415527 USD/galão (ticker=HO=F)
-- 2026-12-23 | heating_oil_cbot | minima: 3.4200000762939453 USD/galão (ticker=HO=F)
-- 2026-12-23 | heating_oil_cbot | volume: 146.0 contratos (ticker=HO=F)
+- 2026-12-23 | heating_oil_cbot | minima: 3.411799907684326 USD/galão (ticker=HO=F)
+- 2026-12-23 | heating_oil_cbot | volume: 260.0 contratos (ticker=HO=F)
+- 2026-12-23 | oleo_cbot | abertura: 58.66999816894531 USD_cts/lb (ticker=ZLH27.CBT)
+- 2026-12-23 | oleo_cbot | fechamento: 58.810001373291016 USD_cts/lb (ticker=ZLH27.CBT)
+- 2026-12-23 | oleo_cbot | fechamento_F27: 58.119998931884766 USD_cts/lb (ticker=ZLF27.CBT venc=jan/27)
+- 2026-12-23 | oleo_cbot | fechamento_H27: 58.810001373291016 USD_cts/lb (ticker=ZLH27.CBT venc=mar/27)
+- 2026-12-23 | oleo_cbot | fechamento_K27: 59.40999984741211 USD_cts/lb (ticker=ZLK27.CBT venc=mai/27)
+- 2026-12-23 | oleo_cbot | fechamento_N27: 59.72999954223633 USD_cts/lb (ticker=ZLN27.CBT venc=jul/27)
+- 2026-12-23 | oleo_cbot | fechamento_Q27: 59.59000015258789 USD_cts/lb (ticker=ZLQ27.CBT venc=ago/27)
+- 2026-12-23 | oleo_cbot | maxima: 58.95000076293945 USD_cts/lb (ticker=ZLH27.CBT)
+- 2026-12-23 | oleo_cbot | minima: 58.65999984741211 USD_cts/lb (ticker=ZLH27.CBT)
+- 2026-12-23 | oleo_cbot | volume: 1627.0 contratos (ticker=ZLH27.CBT)
+- 2026-12-23 | soja_cbot | abertura: 1268.5 USD/bushel (ticker=ZSH27.CBT)
+- 2026-12-23 | soja_cbot | fechamento: 1272.75 USD/bushel (ticker=ZSH27.CBT)
+- 2026-12-23 | soja_cbot | fechamento_F27: 1274.0 USD/bushel (ticker=ZSF27.CBT venc=jan/27)
+- 2026-12-23 | soja_cbot | fechamento_H27: 1272.75 USD/bushel (ticker=ZSH27.CBT venc=mar/27)
+- 2026-12-23 | soja_cbot | fechamento_K27: 1280.0 USD/bushel (ticker=ZSK27.CBT venc=mai/27)
+- 2026-12-23 | soja_cbot | fechamento_N27: 1284.0 USD/bushel (ticker=ZSN27.CBT venc=jul/27)
+- 2026-12-23 | soja_cbot | fechamento_Q27: 1262.0 USD/bushel (ticker=ZSQ27.CBT venc=ago/27)
+- 2026-12-23 | soja_cbot | fechamento_U27: 1223.5 USD/bushel (ticker=ZSU27.CBT venc=set/27)
+- 2026-12-23 | soja_cbot | maxima: 1273.75 USD/bushel (ticker=ZSH27.CBT)
+- 2026-12-23 | soja_cbot | minima: 1268.5 USD/bushel (ticker=ZSH27.CBT)
+- 2026-12-23 | soja_cbot | volume: 5751.0 contratos (ticker=ZSH27.CBT)
 - 2026-12-22 | farelo_cbot | abertura: 350.6000061035156 USD/short_ton (ticker=ZMH27.CBT)
-- 2026-12-22 | farelo_cbot | fechamento: 340.3999938964844 USD/short_ton (ticker=ZMH27.CBT)
+- 2026-12-22 | farelo_cbot | fechamento: 341.3999938964844 USD/short_ton (ticker=ZMH27.CBT)
 - 2026-12-22 | farelo_cbot | fechamento_F27: 337.79998779296875 USD/short_ton (ticker=ZMF27.CBT venc=jan/27)
 - 2026-12-22 | farelo_cbot | fechamento_H27: 340.3999938964844 USD/short_ton (ticker=ZMH27.CBT venc=mar/27)
 - 2026-12-22 | farelo_cbot | fechamento_K27: 344.5 USD/short_ton (ticker=ZMK27.CBT venc=mai/27)
@@ -139,59 +170,36 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-22 | farelo_cbot | fechamento_Q27: 347.1000061035156 USD/short_ton (ticker=ZMQ27.CBT venc=ago/27)
 - 2026-12-22 | farelo_cbot | maxima: 351.1000061035156 USD/short_ton (ticker=ZMH27.CBT)
 - 2026-12-22 | farelo_cbot | minima: 339.20001220703125 USD/short_ton (ticker=ZMH27.CBT)
-- 2026-12-22 | farelo_cbot | volume: 80049.0 contratos (ticker=ZMH27.CBT)
-- 2026-12-22 | heating_oil_cbot | abertura: 3.4316000938415527 USD/galão (ticker=HO=F)
-- 2026-12-22 | heating_oil_cbot | fechamento: 3.4235000610351562 USD/galão (ticker=HO=F)
-- 2026-12-22 | heating_oil_cbot | maxima: 3.4316000938415527 USD/galão (ticker=HO=F)
-- 2026-12-22 | heating_oil_cbot | minima: 3.4200000762939453 USD/galão (ticker=HO=F)
-- 2026-12-22 | heating_oil_cbot | volume: 146.0 contratos (ticker=HO=F)
-- 2026-12-22 | oleo_cbot | abertura: 59.099998474121094 USD_cts/lb (ticker=ZLH27.CBT)
-- 2026-12-22 | oleo_cbot | fechamento: 58.540000915527344 USD_cts/lb (ticker=ZLH27.CBT)
-- 2026-12-22 | oleo_cbot | fechamento_F27: 57.91999816894531 USD_cts/lb (ticker=ZLF27.CBT venc=jan/27)
-- 2026-12-22 | oleo_cbot | fechamento_H27: 58.540000915527344 USD_cts/lb (ticker=ZLH27.CBT venc=mar/27)
-- 2026-12-22 | oleo_cbot | fechamento_K27: 59.130001068115234 USD_cts/lb (ticker=ZLK27.CBT venc=mai/27)
-- 2026-12-22 | oleo_cbot | fechamento_N27: 59.4900016784668 USD_cts/lb (ticker=ZLN27.CBT venc=jul/27)
-- 2026-12-22 | oleo_cbot | fechamento_Q27: 59.34000015258789 USD_cts/lb (ticker=ZLQ27.CBT venc=ago/27)
-- 2026-12-22 | oleo_cbot | maxima: 59.709999084472656 USD_cts/lb (ticker=ZLH27.CBT)
-- 2026-12-22 | oleo_cbot | minima: 58.41999816894531 USD_cts/lb (ticker=ZLH27.CBT)
-- 2026-12-22 | oleo_cbot | volume: 87279.0 contratos (ticker=ZLH27.CBT)
-- 2026-12-22 | soja_cbot | abertura: 1293.0 USD/bushel (ticker=ZSH27.CBT)
-- 2026-12-22 | soja_cbot | fechamento: 1265.75 USD/bushel (ticker=ZSH27.CBT)
-- 2026-12-22 | soja_cbot | fechamento_F27: 1266.5 USD/bushel (ticker=ZSF27.CBT venc=jan/27)
-- 2026-12-22 | soja_cbot | fechamento_H27: 1265.75 USD/bushel (ticker=ZSH27.CBT venc=mar/27)
-- 2026-12-22 | soja_cbot | fechamento_K27: 1273.0 USD/bushel (ticker=ZSK27.CBT venc=mai/27)
-- 2026-12-22 | soja_cbot | fechamento_N27: 1277.0 USD/bushel (ticker=ZSN27.CBT venc=jul/27)
-- 2026-12-22 | soja_cbot | fechamento_Q27: 1256.25 USD/bushel (ticker=ZSQ27.CBT venc=ago/27)
-- 2026-12-22 | soja_cbot | fechamento_U27: 1219.0 USD/bushel (ticker=ZSU27.CBT venc=set/27)
-- 2026-12-22 | soja_cbot | maxima: 1297.25 USD/bushel (ticker=ZSH27.CBT)
-- 2026-12-22 | soja_cbot | minima: 1260.75 USD/bushel (ticker=ZSH27.CBT)
-- 2026-12-22 | soja_cbot | volume: 141691.0 contratos (ticker=ZSH27.CBT)
-- 2026-12-21 | farelo_cbot | abertura: 341.5 USD/short_ton (ticker=ZMH27.CBT)
-- 2026-12-21 | farelo_cbot | fechamento: 350.5 USD/short_ton (ticker=ZMH27.CBT)
-- 2026-12-21 | farelo_cbot | fechamento_F27: 346.79998779296875 USD/short_ton (ticker=ZMF27.CBT venc=jan/27)
-- 2026-12-21 | farelo_cbot | fechamento_H27: 350.5 USD/short_ton (ticker=ZMH27.CBT venc=mar/27)
-- 2026-12-21 | farelo_cbot | fechamento_K27: 354.29998779296875 USD/short_ton (ticker=ZMK27.CBT venc=mai/27)
-- 2026-12-21 | farelo_cbot | fechamento_N27: 358.0 USD/short_ton (ticker=ZMN27.CBT venc=jul/27)
-- 2026-12-21 | farelo_cbot | fechamento_Q27: 355.29998779296875 USD/short_ton (ticker=ZMQ27.CBT venc=ago/27)
-- 2026-12-21 | farelo_cbot | maxima: 352.20001220703125 USD/short_ton (ticker=ZMH27.CBT)
-- 2026-12-21 | farelo_cbot | minima: 341.3999938964844 USD/short_ton (ticker=ZMH27.CBT)
+- 2026-12-22 | farelo_cbot | volume: 95091.0 contratos (ticker=ZMH27.CBT)
+- 2026-12-22 | heating_oil_cbot | abertura: 3.3636999130249023 USD/galão (ticker=HO=F)
+- 2026-12-22 | heating_oil_cbot | fechamento: 3.421299934387207 USD/galão (ticker=HO=F)
+- 2026-12-22 | heating_oil_cbot | maxima: 3.4598000049591064 USD/galão (ticker=HO=F)
+- 2026-12-22 | heating_oil_cbot | minima: 3.3447000980377197 USD/galão (ticker=HO=F)
 
 ---
 
 ## indicators
 
+- 2026-12-23 | biodiesel_us | custo_oleo_usd_galao: 4.4108 USD/galão (7.5 lb × óleo 58.81 cts/lb)
+- 2026-12-23 | biodiesel_us | margem_usd_galao: 1.3711 USD/galão (receita 6.58 (HO 3.42 + 1.5×RIN 2.11) − custo 5.21 (óleo 4.41 + ind 0.80))
+- 2026-12-23 | biodiesel_us | receita_usd_galao: 6.5819 USD/galão (HO 3.42 + 1.5×RIN 2.11)
+- 2026-12-23 | complexo_soja | crush_margin_usd_bu: 1.2458 USD/bushel (Board Crush: farelo 341.10 + oleo 58.81 − soja 1272.75)
+- 2026-12-23 | complexo_soja | far_soj_ratio_pct: 80.4 % (farelo 341.10/sht ÷ (soja 1272.75cts × 33.33) — <80 abundante, >=87 apertado)
 - 2026-12-23 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
 - 2026-12-23 | complexo_soja | indice_suporte_oleo: 80.0 0-100 (óleo domina o crush (4/5 condições))
-- 2026-12-22 | biodiesel_us | custo_oleo_usd_galao: 4.3905 USD/galão (7.5 lb × óleo 58.54 cts/lb)
-- 2026-12-22 | biodiesel_us | margem_usd_galao: 1.398 USD/galão (receita 6.59 (HO 3.42 + 1.5×RIN 2.11) − custo 5.19 (óleo 4.39 + ind 0.80))
-- 2026-12-22 | biodiesel_us | receita_usd_galao: 6.5885 USD/galão (HO 3.42 + 1.5×RIN 2.11)
-- 2026-12-22 | complexo_soja | crush_margin_usd_bu: 1.2707 USD/bushel (Board Crush: farelo 340.40 + oleo 58.54 − soja 1265.75)
-- 2026-12-22 | complexo_soja | far_soj_ratio_pct: 80.68 % (farelo 340.40/sht ÷ (soja 1265.75cts × 33.33) — <80 abundante, >=87 apertado)
+- 2026-12-23 | complexo_soja | oil_meal_spread_usd_bu: -1.0351 USD/bushel (Oleo - Farelo (positivo = oleo manda))
+- 2026-12-23 | complexo_soja | oil_share_pct: 46.3 % (valor oleo 6.47 / total 13.97)
+- 2026-12-23 | soja_paridade_br | brl_saca_paridade: 158.91 BRL/saca60kg (CBOT 1272.75 cts × USD/BRL 5.6635 (sem basis))
+- 2026-12-22 | biodiesel_us | custo_oleo_usd_galao: 4.3853 USD/galão (7.5 lb × óleo 58.47 cts/lb)
+- 2026-12-22 | biodiesel_us | margem_usd_galao: 1.401 USD/galão (receita 6.59 (HO 3.42 + 1.5×RIN 2.11) − custo 5.19 (óleo 4.39 + ind 0.80))
+- 2026-12-22 | biodiesel_us | receita_usd_galao: 6.5863 USD/galão (HO 3.42 + 1.5×RIN 2.11)
+- 2026-12-22 | complexo_soja | crush_margin_usd_bu: 1.2775 USD/bushel (Board Crush: farelo 341.40 + oleo 58.47 − soja 1266.50)
+- 2026-12-22 | complexo_soja | far_soj_ratio_pct: 80.87 % (farelo 341.40/sht ÷ (soja 1266.50cts × 33.33) — <80 abundante, >=87 apertado)
 - 2026-12-22 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
 - 2026-12-22 | complexo_soja | indice_suporte_oleo: 80.0 0-100 (óleo domina o crush (4/5 condições))
-- 2026-12-22 | complexo_soja | oil_meal_spread_usd_bu: -1.0494 USD/bushel (Oleo - Farelo (positivo = oleo manda))
-- 2026-12-22 | complexo_soja | oil_share_pct: 46.23 % (valor oleo 6.44 / total 13.93)
-- 2026-12-22 | soja_paridade_br | brl_saca_paridade: 158.04 BRL/saca60kg (CBOT 1265.75 cts × USD/BRL 5.6635 (sem basis))
+- 2026-12-22 | complexo_soja | oil_meal_spread_usd_bu: -1.0791 USD/bushel (Oleo - Farelo (positivo = oleo manda))
+- 2026-12-22 | complexo_soja | oil_share_pct: 46.13 % (valor oleo 6.43 / total 13.94)
+- 2026-12-22 | soja_paridade_br | brl_saca_paridade: 158.13 BRL/saca60kg (CBOT 1266.50 cts × USD/BRL 5.6635 (sem basis))
 - 2026-12-21 | biodiesel_us | custo_oleo_usd_galao: 4.4377 USD/galão (7.5 lb × óleo 59.17 cts/lb)
 - 2026-12-21 | biodiesel_us | margem_usd_galao: 1.2515 USD/galão (receita 6.49 (HO 3.32 + 1.5×RIN 2.11) − custo 5.24 (óleo 4.44 + ind 0.80))
 - 2026-12-21 | biodiesel_us | receita_usd_galao: 6.4892 USD/galão (HO 3.32 + 1.5×RIN 2.11)
@@ -222,14 +230,6 @@ Notas manuais disponiveis: 0 do consultor · 0 de call.
 - 2026-12-17 | complexo_soja | crush_margin_usd_bu: 1.2468 USD/bushel (Board Crush: farelo 335.50 + oleo 58.53 − soja 1257.25)
 - 2026-12-17 | complexo_soja | far_soj_ratio_pct: 80.06 % (farelo 335.50/sht ÷ (soja 1257.25cts × 33.33) — <80 abundante, >=87 apertado)
 - 2026-12-17 | complexo_soja | indice_sobra_farelo: 0.0 0-100 (sem sobra relevante (0/4 condições))
-- 2026-12-17 | complexo_soja | indice_suporte_oleo: 80.0 0-100 (óleo domina o crush (4/5 condições))
-- 2026-12-17 | complexo_soja | oil_meal_spread_usd_bu: -0.9427 USD/bushel (Oleo - Farelo (positivo = oleo manda))
-- 2026-12-17 | complexo_soja | oil_share_pct: 46.59 % (valor oleo 6.44 / total 13.82)
-- 2026-12-17 | soja_paridade_br | brl_saca_paridade: 158.7 BRL/saca60kg (CBOT 1257.25 cts × USD/BRL 5.7256 (sem basis))
-- 2026-12-16 | biodiesel_us | custo_oleo_usd_galao: 4.2435 USD/galão (7.5 lb × óleo 56.58 cts/lb)
-- 2026-12-16 | biodiesel_us | margem_usd_galao: 1.3632 USD/galão (receita 6.41 (HO 3.24 + 1.5×RIN 2.11) − custo 5.04 (óleo 4.24 + ind 0.80))
-- 2026-12-16 | biodiesel_us | receita_usd_galao: 6.4067 USD/galão (HO 3.24 + 1.5×RIN 2.11)
-- 2026-12-16 | complexo_soja | crush_margin_usd_bu: 1.2287 USD/bushel (Board Crush: farelo 334.20 + oleo 56.58 − soja 1234.75)
 
 ---
 
@@ -409,18 +409,18 @@ Bandas calculadas via MA20+volatilidade+slope curto. Claude Code DEVE refinar co
 
 | Geracao | Horizonte | Alvo | Commodity | Spot ref | Baixo | Central | Alto | Vies |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-23 | 7d | 2026-12-30 | farelo_cbot | 340.40 | 314.93 | 333.36 | 351.79 | baixista |
-| 2026-12-23 | 7d | 2026-12-30 | oleo_cbot | 58.54 | 54.29 | 57.95 | 61.62 | baixista |
-| 2026-12-23 | 7d | 2026-12-30 | soja_cbot | 1265.75 | 1215.37 | 1268.30 | 1321.24 | lateral |
-| 2026-12-23 | 30d | 2027-01-22 | farelo_cbot | 340.40 | 269.91 | 308.06 | 346.22 | baixista |
-| 2026-12-23 | 30d | 2027-01-22 | oleo_cbot | 58.54 | 48.49 | 56.07 | 63.65 | baixista |
-| 2026-12-23 | 30d | 2027-01-22 | soja_cbot | 1265.75 | 1168.73 | 1278.31 | 1387.90 | altista |
-| 2026-12-22 | 7d | 2026-12-29 | farelo_cbot | 340.40 | 324.52 | 342.51 | 360.49 | baixista |
-| 2026-12-22 | 7d | 2026-12-29 | oleo_cbot | 58.54 | 54.99 | 58.65 | 62.32 | baixista |
-| 2026-12-22 | 7d | 2026-12-29 | soja_cbot | 1265.75 | 1244.07 | 1295.38 | 1346.69 | lateral |
-| 2026-12-22 | 30d | 2027-01-21 | farelo_cbot | 340.40 | 280.18 | 317.41 | 354.64 | baixista |
-| 2026-12-22 | 30d | 2027-01-21 | oleo_cbot | 58.54 | 49.20 | 56.78 | 64.36 | baixista |
-| 2026-12-22 | 30d | 2027-01-21 | soja_cbot | 1265.75 | 1199.74 | 1305.96 | 1412.19 | altista |
+| 2026-12-23 | 7d | 2026-12-30 | farelo_cbot | 341.10 | 315.36 | 333.39 | 351.42 | baixista |
+| 2026-12-23 | 7d | 2026-12-30 | oleo_cbot | 58.81 | 54.56 | 58.21 | 61.86 | baixista |
+| 2026-12-23 | 7d | 2026-12-30 | soja_cbot | 1272.75 | 1220.52 | 1273.05 | 1325.58 | lateral |
+| 2026-12-23 | 30d | 2027-01-22 | farelo_cbot | 341.10 | 268.86 | 306.19 | 343.51 | baixista |
+| 2026-12-23 | 30d | 2027-01-22 | oleo_cbot | 58.81 | 48.78 | 56.33 | 63.89 | baixista |
+| 2026-12-23 | 30d | 2027-01-22 | soja_cbot | 1272.75 | 1168.18 | 1276.92 | 1385.66 | lateral |
+| 2026-12-22 | 7d | 2026-12-29 | farelo_cbot | 341.40 | 324.52 | 342.51 | 360.49 | baixista |
+| 2026-12-22 | 7d | 2026-12-29 | oleo_cbot | 58.47 | 54.99 | 58.65 | 62.32 | baixista |
+| 2026-12-22 | 7d | 2026-12-29 | soja_cbot | 1266.50 | 1244.07 | 1295.38 | 1346.69 | lateral |
+| 2026-12-22 | 30d | 2027-01-21 | farelo_cbot | 341.40 | 280.18 | 317.41 | 354.64 | baixista |
+| 2026-12-22 | 30d | 2027-01-21 | oleo_cbot | 58.47 | 49.20 | 56.78 | 64.36 | baixista |
+| 2026-12-22 | 30d | 2027-01-21 | soja_cbot | 1266.50 | 1199.74 | 1305.96 | 1412.19 | altista |
 | 2026-12-21 | 7d | 2026-12-28 | farelo_cbot | 350.50 | 319.23 | 335.94 | 352.66 | baixista |
 | 2026-12-21 | 7d | 2026-12-28 | oleo_cbot | 59.17 | 54.32 | 58.01 | 61.70 | baixista |
 | 2026-12-21 | 7d | 2026-12-28 | soja_cbot | 1294.25 | 1223.42 | 1271.93 | 1320.45 | lateral |
@@ -443,21 +443,21 @@ Bandas calculadas via MA20+volatilidade+slope curto. Claude Code DEVE refinar co
 
 **9 item(ns).** Frase-gatilho: "lê a fila de julgamento e trata"
 
-## 🔴 [nivel_tese] soja_cbot fechou em 1265.75 — acima da resistencia 1180.00
-- id: `alerta-quebra_resistencia-soja_cbot-2026-12-22`
-- fato: soja_cbot = 1265.75 vs nivel 1180.00 (2026-12-22)
+## 🔴 [nivel_tese] soja_cbot fechou em 1272.75 — acima da resistencia 1180.00
+- id: `alerta-quebra_resistencia-soja_cbot-2026-12-23`
+- fato: soja_cbot = 1272.75 vs nivel 1180.00 (2026-12-23)
 - refs: soja_cbot
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
-## 🔴 [nivel_tese] oleo_cbot fechou em 58.54 — abaixo do suporte 72.00
-- id: `alerta-quebra_suporte-oleo_cbot-2026-12-22`
-- fato: oleo_cbot = 58.54 vs nivel 72.00 (2026-12-22)
+## 🔴 [nivel_tese] oleo_cbot fechou em 58.81 — abaixo do suporte 72.00
+- id: `alerta-quebra_suporte-oleo_cbot-2026-12-23`
+- fato: oleo_cbot = 58.81 vs nivel 72.00 (2026-12-23)
 - refs: oleo_cbot
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
-## 🔴 [nivel_tese] farelo_cbot fechou em 340.40 — acima da resistencia 325.00
-- id: `alerta-quebra_resistencia-farelo_cbot-2026-12-22`
-- fato: farelo_cbot = 340.40 vs nivel 325.00 (2026-12-22)
+## 🔴 [nivel_tese] farelo_cbot fechou em 341.10 — acima da resistencia 325.00
+- id: `alerta-quebra_resistencia-farelo_cbot-2026-12-23`
+- fato: farelo_cbot = 341.10 vs nivel 325.00 (2026-12-23)
 - refs: farelo_cbot
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
@@ -467,9 +467,9 @@ Bandas calculadas via MA20+volatilidade+slope curto. Claude Code DEVE refinar co
 - refs: usd_brl_ptax
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
-## 🔴 [nivel_tese] complexo_soja fechou em 1.27 — abaixo do suporte 2.50
-- id: `alerta-quebra_suporte-complexo_soja-2026-12-22`
-- fato: complexo_soja = 1.27 vs nivel 2.50 (2026-12-22)
+## 🔴 [nivel_tese] complexo_soja fechou em 1.25 — abaixo do suporte 2.50
+- id: `alerta-quebra_suporte-complexo_soja-2026-12-23`
+- fato: complexo_soja = 1.25 vs nivel 2.50 (2026-12-23)
 - refs: complexo_soja
 - leitura: Confirma ou muda a tese? O que voce faria diferente sabendo disso?
 
